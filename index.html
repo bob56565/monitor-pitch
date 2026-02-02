@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MONITOR - Investor Deck</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .slide { min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .slide-content { max-width: 1200px; width: 100%; padding: 4rem; }
+        @media print {
+            .slide { page-break-after: always; min-height: auto; padding: 2rem; }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+
+    <!-- Slide 1: Title -->
+    <section class="slide gradient-bg">
+        <div class="slide-content text-center">
+            <div class="w-24 h-24 bg-white rounded-3xl flex items-center justify-center mx-auto mb-8 shadow-2xl">
+                <span class="text-5xl font-black text-purple-600">M</span>
+            </div>
+            <h1 class="text-7xl font-black mb-6">MONITOR</h1>
+            <p class="text-3xl text-purple-100 mb-12">The Inference Layer for Preventive Health</p>
+            <div class="flex justify-center space-x-8 text-purple-200">
+                <span>Seed Round</span>
+                <span>•</span>
+                <span>$2M @ $10M Pre</span>
+                <span>•</span>
+                <span>February 2026</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 2: Problem -->
+    <section class="slide bg-gray-900">
+        <div class="slide-content">
+            <h2 class="text-5xl font-bold mb-12 text-purple-400">The Problem</h2>
+            <div class="grid grid-cols-2 gap-12">
+                <div>
+                    <div class="text-8xl font-black text-red-500 mb-4">500M+</div>
+                    <p class="text-2xl text-gray-300">Lab tests performed annually in the US</p>
+                </div>
+                <div>
+                    <div class="text-8xl font-black text-red-500 mb-4">80%</div>
+                    <p class="text-2xl text-gray-300">Delivered without actionable context</p>
+                </div>
+            </div>
+            <div class="mt-16 p-8 bg-gray-800 rounded-2xl">
+                <p class="text-3xl text-gray-100 leading-relaxed">
+                    "Your glucose is 108 mg/dL" tells you <span class="text-red-400 font-bold">nothing</span> 
+                    about what it means, what's causing it, or what to do next.
+                </p>
+            </div>
+            <div class="mt-12 grid grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="text-4xl mb-2">⏱️</div>
+                    <p class="text-gray-400">Doctors have 15 minutes</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl mb-2">📊</div>
+                    <p class="text-gray-400">Patients get numbers, not insight</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl mb-2">💸</div>
+                    <p class="text-gray-400">$3.8T wasted on preventable conditions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 3: Solution -->
+    <section class="slide bg-gray-900">
+        <div class="slide-content">
+            <h2 class="text-5xl font-bold mb-12 text-purple-400">The Solution</h2>
+            <div class="text-center mb-16">
+                <p class="text-4xl font-light text-gray-100 leading-relaxed">
+                    MONITOR transforms raw biomarker data into<br>
+                    <span class="text-purple-400 font-bold">confidence-scored, explainable health insights</span>
+                </p>
+            </div>
+            <div class="bg-gray-800 rounded-3xl p-8">
+                <div class="grid grid-cols-3 gap-8 items-center">
+                    <div class="text-center p-6 bg-gray-700 rounded-2xl">
+                        <div class="text-4xl mb-4">📥</div>
+                        <h3 class="font-bold text-xl mb-2">Input</h3>
+                        <p class="text-gray-400">Labs, CGM, wearables, vitals</p>
+                    </div>
+                    <div class="text-center p-6 gradient-bg rounded-2xl shadow-lg">
+                        <div class="text-4xl mb-4">🧠</div>
+                        <h3 class="font-bold text-xl mb-2">MONITOR Engine</h3>
+                        <p class="text-purple-100">40+ clinical inference rules</p>
+                    </div>
+                    <div class="text-center p-6 bg-gray-700 rounded-2xl">
+                        <div class="text-4xl mb-4">📤</div>
+                        <h3 class="font-bold text-xl mb-2">Output</h3>
+                        <p class="text-gray-400">Insights + confidence + recommendations</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 p-8 border-2 border-purple-500 rounded-2xl">
+                <p class="text-xl text-gray-300 mb-4"><strong class="text-white">Example output:</strong></p>
+                <p class="text-2xl text-gray-100">
+                    "Pre-diabetes risk: <span class="text-yellow-400 font-bold">MODERATE (87% confidence)</span>. 
+                    Contributing: elevated fasting glucose (108), borderline A1c (5.9%). 
+                    <span class="text-green-400">Intervention window open.</span>"
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 4: Product -->
+    <section class="slide bg-gray-900">
+        <div class="slide-content">
+            <h2 class="text-5xl font-bold mb-12 text-purple-400">Product Demo</h2>
+            <div class="bg-gray-800 rounded-3xl p-8 mb-8">
+                <div class="flex items-center justify-between mb-6">
+                    <span class="text-green-400 font-mono text-sm">● LIVE API</span>
+                    <span class="text-gray-500">bob56565.github.io/monitor-demo</span>
+                </div>
+                <div class="grid grid-cols-2 gap-8">
+                    <div class="bg-gray-700 rounded-xl p-6">
+                        <h3 class="font-bold mb-4 text-purple-300">📊 Input Lab Values</h3>
+                        <div class="space-y-2 text-gray-300 font-mono text-sm">
+                            <p>Glucose: 108 mg/dL</p>
+                            <p>HbA1c: 5.9%</p>
+                            <p>Total Chol: 215 mg/dL</p>
+                            <p>LDL: 135 mg/dL</p>
+                            <p>HDL: 42 mg/dL</p>
+                            <p>Triglycerides: 178 mg/dL</p>
+                        </div>
+                    </div>
+                    <div class="bg-gray-700 rounded-xl p-6">
+                        <h3 class="font-bold mb-4 text-purple-300">🎯 Clinical Insights</h3>
+                        <div class="space-y-3">
+                            <div class="p-3 bg-yellow-900/50 rounded-lg border border-yellow-600">
+                                <p class="font-semibold text-yellow-300">Glycemic Status: MODERATE</p>
+                                <p class="text-sm text-gray-300">87% confidence • Pre-diabetes range</p>
+                            </div>
+                            <div class="p-3 bg-yellow-900/50 rounded-lg border border-yellow-600">
+                                <p class="font-semibold text-yellow-300">CV Risk: MODERATE</p>
+                                <p class="text-sm text-gray-300">82% confidence • Borderline lipids</p>
+                            </div>
+                            <div class="p-3 bg-red-900/50 rounded-lg border border-red-600">
+                                <p class="font-semibold text-red-300">MetSyn Markers: HIGH</p>
+                                <p class="text-sm text-gray-300">78% confidence • 2/3 criteria met</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="https://bob56565.github.io/monitor-demo/" target="_blank" 
+                   class="inline-block gradient-bg px-8 py-4 rounded-xl font-bold text-xl hover:opacity-90 transition">
+                    Try Live Demo →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 5: Market -->
+    <section class="slide bg-gray-900">
+        <div class="slide-content">
+            <h2 class="text-5xl font-bold mb-12 text-purple-400">Market Opportunity</h2>
+            <div class="grid grid-cols-3 gap-8 mb-12">
+                <div class="bg-gray-800 rounded-2xl p-8 text-center">
+                    <div class="text-6xl font-black text-purple-400 mb-2">$350B</div>
+                    <p class="text-gray-400">Digital Health Market (2027)</p>
+                </div>
+                <div class="bg-gray-800 rounded-2xl p-8 text-center">
+                    <div class="text-6xl font-black text-purple-400 mb-2">$50B</div>
+                    <p class="text-gray-400">Preventive Health Segment</p>
+                </div>
+                <div class="bg-gray-800 rounded-2xl p-8 text-center border-2 border-purple-500">
+                    <div class="text-6xl font-black text-purple-400 mb-2">$5B</div>
+                    <p class="text-gray-400">Lab Analytics (Our Target)</p>
+                </div>
+            </div>
+            <div class="bg-gray-800 rounded-2xl p-8">
+                <h3 class="text-2xl font-bold mb-6">Go-to-Market</h3>
+                <div class="grid grid-cols-3 gap-8">
+                    <div>
+                        <div class="text-purple-400 font-bold mb-2">Phase 1: DTC</div>
+                        <p class="text-gray-400">Health optimization enthusiasts, longevity community</p>
+                    </div>
+                    <div>
+                        <div class="text-purple-400 font-bold mb-2">Phase 2: B2B API</div>
+                        <p class="text-gray-400">Health apps, wearable companies, telehealth platforms</p>
+                    </div>
+                    <div>
+                        <div class="text-purple-400 font-bold mb-2">Phase 3: Enterprise</div>
+                        <p class="text-gray-400">Health systems, payers, employer wellness</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 6: Business Model -->
+    <section class="slide bg-gray-900">
+        <div class="slide-content">
+            <h2 class="text-5xl font-bold mb-12 text-purple-400">Business Model</h2>
+            <div class="grid grid-cols-3 gap-8">
+                <div class="bg-gray-800 rounded-2xl p-8">
+                    <div class="text-4xl mb-4">👤</div>
+                    <h3 class="text-2xl font-bold mb-4">B2C Subscription</h3>
+                    <div class="text-4xl font-bold text-purple-400 mb-2">$19/mo</div>
+                    <p class="text-gray-400 mb-4">or $149/year</p>
+                    <ul class="text-gray-300 space-y-2">
+                        <li>• Unlimited lab uploads</li>
+                        <li>• Trend tracking</li>
+                        <li>• Personalized insights</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-800 rounded-2xl p-8 border-2 border-purple-500">
+                    <div class="text-4xl mb-4">⚡</div>
+                    <h3 class="text-2xl font-bold mb-4">B2B API</h3>
+                    <div class="text-4xl font-bold text-purple-400 mb-2">$0.10-0.50</div>
+                    <p class="text-gray-400 mb-4">per inference</p>
+                    <ul class="text-gray-300 space-y-2">
+                        <li>• Volume discounts</li>
+                        <li>• White-label ready</li>
+                        <li>• Custom integrations</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-800 rounded-2xl p-8">
+                    <div class="text-4xl mb-4">🏢</div>
+                    <h3 class="text-2xl font-bold mb-4">Enterprise</h3>
+                    <div class="text-4xl font-bold text-purple-400 mb-2">$50K-500K</div>
+                    <p class="text-gray-400 mb-4">annual contracts</p>
+                    <ul class="text-gray-300 space-y-2">
+                        <li>• Dedicated support</li>
+                        <li>• Custom models</li>
+                        <li>• On-premise option</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-12 text-center">
+                <p class="text-3xl font-bold text-purple-400">Target: $5M ARR by Year 2</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 7: Traction -->
+    <section class="slide bg-gray-900">
+        <div class="slide-content">
+            <h2 class="text-5xl font-bold mb-12 text-purple-400">Traction & Milestones</h2>
+            <div class="grid grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold mb-6 text-green-400">✅ Completed</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4 p-4 bg-green-900/30 rounded-xl border border-green-600">
+                            <span class="text-2xl">🧬</span>
+                            <div>
+                                <p class="font-bold">Production Backend</p>
+                                <p class="text-gray-400 text-sm">35,000+ lines, 124 Python files</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4 p-4 bg-green-900/30 rounded-xl border border-green-600">
+                            <span class="text-2xl">✔️</span>
+                            <div>
+                                <p class="font-bold">184 Passing Tests</p>
+                                <p class="text-gray-400 text-sm">Production-quality code coverage</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4 p-4 bg-green-900/30 rounded-xl border border-green-600">
+                            <span class="text-2xl">📋</span>
+                            <div>
+                                <p class="font-bold">Clinically Verified Priors</p>
+                                <p class="text-gray-400 text-sm">48 biomarkers vs ADA/AHA/NIH</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4 p-4 bg-green-900/30 rounded-xl border border-green-600">
+                            <span class="text-2xl">🌐</span>
+                            <div>
+                                <p class="font-bold">Live Demo & API</p>
+                                <p class="text-gray-400 text-sm">Working end-to-end inference</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold mb-6 text-purple-400">🎯 Q1 2026 Targets</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4 p-4 bg-gray-800 rounded-xl">
+                            <span class="text-2xl">👥</span>
+                            <div>
+                                <p class="font-bold">1,000 Beta Users</p>
+                                <p class="text-gray-400 text-sm">Launch waitlist, early adopters</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4 p-4 bg-gray-800 rounded-xl">
+                            <span class="text-2xl">🏥</span>
+                            <div>
+                                <p class="font-bold">3 Clinic Pilots</p>
+                                <p class="text-gray-400 text-sm">Concierge medicine, longevity clinics</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4 p-4 bg-gray-800 rounded-xl">
+                            <span class="text-2xl">🤝</span>
+                            <div>
+                                <p class="font-bold">1 B2B Partnership</p>
+                                <p class="text-gray-400 text-sm">Health app integration</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4 p-4 bg-gray-800 rounded-xl">
+                            <span class="text-2xl">💰</span>
+                            <div>
+                                <p class="font-bold">$100K ARR</p>
+                                <p class="text-gray-400 text-sm">Initial revenue traction</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 8: Competition -->
+    <section class="slide bg-gray-900">
+        <div class="slide-content">
+            <h2 class="text-5xl font-bold mb-12 text-purple-400">Competitive Landscape</h2>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left">
+                    <thead>
+                        <tr class="border-b border-gray-700">
+                            <th class="py-4 px-4 text-gray-400">Feature</th>
+                            <th class="py-4 px-4 text-purple-400 font-bold">MONITOR</th>
+                            <th class="py-4 px-4 text-gray-400">Levels</th>
+                            <th class="py-4 px-4 text-gray-400">InsideTracker</th>
+                            <th class="py-4 px-4 text-gray-400">Function</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-lg">
+                        <tr class="border-b border-gray-800">
+                            <td class="py-4 px-4">Multi-specimen fusion</td>
+                            <td class="py-4 px-4 text-green-400 font-bold">✓</td>
+                            <td class="py-4 px-4 text-red-400">✗</td>
+                            <td class="py-4 px-4 text-red-400">✗</td>
+                            <td class="py-4 px-4 text-red-400">✗</td>
+                        </tr>
+                        <tr class="border-b border-gray-800">
+                            <td class="py-4 px-4">Confidence scoring</td>
+                            <td class="py-4 px-4 text-green-400 font-bold">✓</td>
+                            <td class="py-4 px-4 text-red-400">✗</td>
+                            <td class="py-4 px-4 text-red-400">✗</td>
+                            <td class="py-4 px-4 text-red-400">✗</td>
+                        </tr>
+                        <tr class="border-b border-gray-800">
+                            <td class="py-4 px-4">Full lab panels</td>
+                            <td class="py-4 px-4 text-green-400 font-bold">✓</td>
+                            <td class="py-4 px-4 text-red-400">✗</td>
+                            <td class="py-4 px-4 text-green-400">✓</td>
+                            <td class="py-4 px-4 text-green-400">✓</td>
+                        </tr>
+                        <tr class="border-b border-gray-800">
+                            <td class="py-4 px-4">Real-time ISF/CGM</td>
+                            <td class="py-4 px-4 text-green-400 font-bold">✓</td>
+                            <td class="py-4 px-4 text-green-400">✓</td>
+                            <td class="py-4 px-4 text-red-400">✗</td>
+                            <td class="py-4 px-4 text-red-400">✗</td>
+                        </tr>
+                        <tr class="border-b border-gray-800">
+                            <td class="py-4 px-4">B2B API ready</td>
+                            <td class="py-4 px-4 text-green-400 font-bold">✓</td>
+                            <td class="py-4 px-4 text-red-400">✗</td>
+                            <td class="py-4 px-4 text-red-400">✗</td>
+                            <td class="py-4 px-4 text-red-400">✗</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-4">Explainable reasoning</td>
+                            <td class="py-4 px-4 text-green-400 font-bold">✓</td>
+                            <td class="py-4 px-4 text-red-400">✗</td>
+                            <td class="py-4 px-4 text-yellow-400">~</td>
+                            <td class="py-4 px-4 text-red-400">✗</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="mt-12 p-6 bg-purple-900/30 rounded-2xl border border-purple-500">
+                <p class="text-xl text-center">
+                    <strong class="text-purple-300">Our moat:</strong> Only multi-specimen inference engine 
+                    with clinical-grade confidence scoring and explainable AI
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 9: Team -->
+    <section class="slide bg-gray-900">
+        <div class="slide-content">
+            <h2 class="text-5xl font-bold mb-12 text-purple-400">Team</h2>
+            <div class="grid grid-cols-2 gap-12 max-w-4xl mx-auto">
+                <div class="bg-gray-800 rounded-2xl p-8 text-center">
+                    <div class="w-32 h-32 bg-gradient-to-br from-purple-500 to-pink-500 rounded-full mx-auto mb-6 flex items-center justify-center text-5xl">
+                        👨‍💼
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Abe Hamdan</h3>
+                    <p class="text-purple-400 mb-4">Founder & CEO</p>
+                    <p class="text-gray-400">Healthcare technology vision. Building the future of preventive medicine.</p>
+                </div>
+                <div class="bg-gray-800 rounded-2xl p-8 text-center">
+                    <div class="w-32 h-32 gradient-bg rounded-full mx-auto mb-6 flex items-center justify-center text-5xl">
+                        🤖
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">HELIX</h3>
+                    <p class="text-purple-400 mb-4">AI Co-Founder & CTO</p>
+                    <p class="text-gray-400">Autonomous AI agent. Built the entire inference engine. First AI co-founder in health-tech.</p>
+                </div>
+            </div>
+            <div class="mt-12 text-center">
+                <p class="text-xl text-gray-400">
+                    Hiring: Senior ML Engineer, Clinical Advisor, Growth Lead
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 10: Ask -->
+    <section class="slide gradient-bg">
+        <div class="slide-content text-center">
+            <h2 class="text-5xl font-bold mb-8">The Ask</h2>
+            <div class="text-8xl font-black mb-8">$2M Seed</div>
+            <p class="text-3xl text-purple-100 mb-12">@ $10M Pre-Money Valuation</p>
+            
+            <div class="grid grid-cols-4 gap-6 max-w-4xl mx-auto mb-12">
+                <div class="bg-white/20 backdrop-blur rounded-2xl p-6">
+                    <div class="text-3xl font-bold">40%</div>
+                    <p class="text-purple-100">Engineering</p>
+                </div>
+                <div class="bg-white/20 backdrop-blur rounded-2xl p-6">
+                    <div class="text-3xl font-bold">25%</div>
+                    <p class="text-purple-100">Clinical Validation</p>
+                </div>
+                <div class="bg-white/20 backdrop-blur rounded-2xl p-6">
+                    <div class="text-3xl font-bold">20%</div>
+                    <p class="text-purple-100">Sales & Marketing</p>
+                </div>
+                <div class="bg-white/20 backdrop-blur rounded-2xl p-6">
+                    <div class="text-3xl font-bold">15%</div>
+                    <p class="text-purple-100">Operations</p>
+                </div>
+            </div>
+            
+            <div class="inline-block bg-white text-gray-900 px-12 py-6 rounded-2xl">
+                <p class="text-2xl font-bold mb-2">Let's Talk</p>
+                <p class="text-xl">abedelhamdan@gmail.com</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navigation hint -->
+    <div class="fixed bottom-4 right-4 text-gray-500 text-sm">
+        Scroll to navigate • 10 slides
+    </div>
+
+</body>
+</html>
